@@ -8,7 +8,7 @@ Puzzle Swap Complete Collection
   <img src="Images/bigmac.bmp" width="400">
 </p>
 
-Custom SpotPass BOSS files for the Nintendo 3DS game StreetPass Mii Plaza
+Custom SpotPass BOSS file for the Nintendo 3DS game StreetPass Mii Plaza
 
 Includes **all available puzzles** with unique IDs
 
