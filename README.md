@@ -1,4 +1,8 @@
-# Puzzle-Swap-SpotPass-BOSS
+<h1 align="center">
+StreetPass Mii Plaza Puzzle Swap Archive
+</h1>
+
+<br>
 
 <p align="center">
   <img src="Images/bigmac.bmp" width="400">
@@ -18,7 +22,7 @@ Includes **all available puzzles** with unique IDs
 
 `- 57 Puzzles available on EUR and USA Mii Plaza`
 
-**Total: 1878 puzzle pieces**
+<h3 align="center">Total: 1878 puzzle pieces</h3>
 
 <p align="center">
   <img src="Images/ana.bmp" width="400">
@@ -26,21 +30,22 @@ Includes **all available puzzles** with unique IDs
 
 ## How to Install
 
-Go to releases and download the file from the **same region** as your 3DS/Mii Plaza.
+Go to <a href="https://github.com/DBBDX/Puzzle-Swap-SpotPass-BOSS/releases/tag/BOSS">
+releases</a> and download the file from the <ins>same region</ins> as your 3DS/Mii Plaza
 
-Make sure StreetPass & SpotPass are enabled in Mii Plaza.
+Make sure StreetPass & SpotPass are enabled in Mii Plaza
 
-Copy files to a new folder on the SD card **(if you're using an FTP client, be sure to change the FTP transfer type from automatic to binary)**.
+Copy files to a new folder on the SD card **(if you're using an FTP client, be sure to change the FTP transfer type from automatic to <ins>binary</ins>)**
 
-Go to FBI and select SD, then go to the folder you copied.
+Go to FBI and select SD, then go to the folder you copied
 
-Select current directory and then copy all contents.
+Select current directory and then copy all contents
 
-Go back to FBI's main menu and select EXT Save Data.
+Go back to FBI's main menu and select EXT Save Data
 
-Search for StreetPass Mii Plaza, then browse SpotPass data.
+Search for StreetPass Mii Plaza, then browse SpotPass data
 
-Select current directory and then paste (replace all files if asked).
+Select current directory and then paste (replace all files if asked)
 
 <p align="center">
   <img src="Images/bandbrothers.gif" width="400">
