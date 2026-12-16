@@ -43,7 +43,7 @@ Search for StreetPass Mii Plaza, then browse SpotPass data.
 Select current directory and then paste (replace all files if asked).
 
 <p align="center">
-  <img src="https://github.com/DBBDX/Puzzle-Swap-SpotPass-BOSS/main/Images/bandbrothers.gif" width="500">
+  <img src="Images/bandbrothers.gif" width="400">
 </p>
 
 ## P.S.
