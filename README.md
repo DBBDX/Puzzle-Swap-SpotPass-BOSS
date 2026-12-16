@@ -1,5 +1,5 @@
 <h1 align="center">
-StreetPass Mii Plaza Puzzle Swap Archive
+StreetPass Mii Plaza: Puzzle Swap Complete Collection
 </h1>
 
 <br>
@@ -8,7 +8,7 @@ StreetPass Mii Plaza Puzzle Swap Archive
   <img src="Images/bigmac.bmp" width="400">
 </p>
 
-Custom SpotPass BOSS files for the Nintendo 3DS game StreetPass Mii Plaza: *Puzzle Swap*
+Custom SpotPass BOSS files for the Nintendo 3DS game StreetPass Mii Plaza
 
 Includes **all available puzzles** with unique IDs
 
@@ -30,22 +30,23 @@ Includes **all available puzzles** with unique IDs
 
 ## How to Install
 
-Go to <a href="https://github.com/DBBDX/Puzzle-Swap-SpotPass-BOSS/releases/tag/BOSS">
+- Go to <a href="https://github.com/DBBDX/Puzzle-Swap-SpotPass-BOSS/releases/tag/BOSS">
 releases</a> and download the file from the <ins>same region</ins> as your 3DS/Mii Plaza
 
-Make sure StreetPass & SpotPass are enabled in Mii Plaza
+- Make sure StreetPass & SpotPass are enabled in Mii Plaza
 
-Copy files to a new folder on the SD card **(if you're using an FTP client, be sure to change the FTP transfer type from automatic to <ins>binary</ins>)**
+- Copy files to a new folder on the SD card<br>
+**(if you're using an FTP client, be sure to change the FTP transfer type from automatic to <ins>binary</ins>)**
 
-Go to FBI and select SD, then go to the folder you copied
+- Go to FBI and select SD, then go to the folder you copied
 
-Select current directory and then copy all contents
+- Select current directory and then copy all contents
 
-Go back to FBI's main menu and select EXT Save Data
+- Go back to FBI's main menu and select EXT Save Data
 
-Search for StreetPass Mii Plaza, then browse SpotPass data
+- Search for StreetPass Mii Plaza, then browse SpotPass data
 
-Select current directory and then paste (replace all files if asked)
+- Select current directory and then paste (replace all files if asked)
 
 <p align="center">
   <img src="Images/bandbrothers.gif" width="400">
@@ -53,14 +54,13 @@ Select current directory and then paste (replace all files if asked)
 
 ## P.S.
 
-The BOSS data gives you ***one piece*** from a random puzzle.
+The BOSS data gives you ***one piece*** from a random puzzle
 
-To complete the rest, you'll need to *collect pieces via StreetPass*.
+The remaining pieces must be collected via *StreetPass*
 
 ---
 
-Thanks to **benny4720** (check out this guide) and **tastymeatball** for the original custom BOSS files (check out this website) - use IPv6.
+Thanks to **benny4720** (check out this <a href="https://docs.google.com/document/d/1rJqhJRl9Q98n97QjsYJONY0izU4e0djyqnJt1unp5vQ/edit?usp=sharing">guide</a>) and **tastymeatball** for the original custom BOSS files (check out this <a href="https://wiiucodes.ddnss.eu/">website</a>) - use IPv6
 
-For any questions or more info, you can join this Discord server:
+For any questions or more info, join this <a href="https://discord.gg/tZ96bgM9uT">Discord server</a>
 
-https://discord.gg/tZ96bgM9uT
