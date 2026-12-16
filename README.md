@@ -1,5 +1,5 @@
 <h1 align="center">
-StreetPass Mii Plaza: Puzzle Swap Complete Collection
+Puzzle Swap Complete Collection
 </h1>
 
 <br>
